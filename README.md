@@ -1,6 +1,40 @@
 [![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/MicrosoftDocs/mslearn-advanced-copilot)
 
 # Apply advanced GitHub Copilot techniques
+
+## 🚀 How to Run This Project
+
+1. **Clone the repository**  
+    ```sh
+    git clone https://github.com/MicrosoftDocs/mslearn-advanced-copilot.git
+    cd mslearn-advanced-copilot
+    ```
+
+2. **Install dependencies**  
+    It’s recommended to use a virtual environment:
+    ```sh
+    python3 -m venv .venv
+    source .venv/bin/activate
+    pip install -r requirements.txt
+    ```
+
+3. **Run the FastAPI server**  
+    ```sh
+    uvicorn main:app --reload
+    ```
+
+4. **Access the API documentation**  
+    Open your browser and go to:  
+    [http://localhost:8000/docs](http://localhost:8000/docs)
+
+5. **Run tests**  
+    To run the unit tests:
+    ```sh
+    python -m pytest
+    ```
+
+> **Note:**  
+> If you are using GitHub Codespaces or a dev container, the server may start automatically and be accessible via the forwarded port.
 Discover new ways to leverage advanced GitHub Copilot techniques within a Python repository to implement an interactive HTML form and an Application Programming Interface (API) endpoint. 
 Gain more practical experience by using this repository that contains a Python Web Application that hosts a Travel Weather API.
 
